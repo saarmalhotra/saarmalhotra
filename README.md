@@ -1,102 +1,58 @@
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Saar Malhotra: robotics, computer vision and full-stack developer" />
+<img src="./hero.svg" width="100%" alt="Saar Malhotra: AI, machine learning and image processing" />
 
 [`LinkedIn`](https://linkedin.com/in/YOUR_LINKEDIN) · [`LeetCode`](https://leetcode.com/u/YOUR_LEETCODE) · [`Email`](mailto:saarmalhotra@gmail.com)
 
+**B.Tech CSE @ KIET (2025 – present) · CGPA 8.4**
+
 </div>
 
-## 🧠 `system.architecture`
+## 🧠 About
 
-> Drag or zoom the diagram.
+I build systems that **see and learn**: object segmentation, visual feature matching and intelligent agents.
 
 ```mermaid
 flowchart LR
-  subgraph Sense
-    CAM[Camera]
-    IMU[IMU]
-    GNSS[GNSS]
-  end
-  subgraph Think
-    DET[YOLOv8 segmentation]
-    VIO[Visual Inertial Odometry]
-    EKF[EKF + map matching]
-  end
-  subgraph Act
-    WEB[Web analysis]
-    NAV[Autonomous navigation]
-    APP[Offline tracking app]
-  end
-  CAM --> DET --> WEB
-  CAM --> VIO --> NAV
-  IMU --> VIO
-  IMU --> EKF --> APP
-  GNSS --> EKF
+  A[Image] --> B[Preprocess] --> C[Features] --> D[Model] --> E[Prediction]
 ```
 
-## 🛰️ `ls ./missions` <sub>click to expand</sub>
+## 🔬 Featured work
 
-<details>
-<summary><b>🕷️ wall-climbing-inspector</b> · SIH ’26 national rounds</summary>
+<details open>
+<summary><b>Surface crack segmentation</b> · YOLOv8, Raspberry Pi 5</summary>
 <br>
 
-A Mecanum-drive, quad-ducted-fan suction robot that climbs dams, monuments and bridges for structural inspection.
-
-- Real-time crack segmentation with **YOLOv8 on Raspberry Pi 5**, plus a web analysis interface
-- Kinematics and control simulated in **MATLAB / Simulink**
-- Won at institute level and advanced to the national rounds
+Real-time crack detection for structural inspection, running on-device with a web analysis interface. Built for SIH ’26 and advanced to the national rounds.
 </details>
 
 <details>
-<summary><b>📡 gnss-blackout-navigator</b> · EKF sensor fusion</summary>
+<summary><b>Visual navigation on Mars terrain</b> · OpenCV, VIO, ROS</summary>
 <br>
 
-Offline Flutter app that tracks location from the phone's accelerometer, gyroscope and magnetometer.
-
-- **Extended Kalman Filter** with map matching and kinematic constraints
-- Drift held **under 10%** during total GNSS blackout (IO-VNBD dataset)
+Feature detection and matching (ORB, BRIEF, AKAZE, FAST) with Visual Inertial Odometry in Gazebo. ISRO Robotics Challenge ’26.
 </details>
 
 <details>
-<summary><b>🚁 martian-drone-nav</b> · ISRO Robotics Challenge ’26</summary>
+<summary><b>Tracking through GNSS blackout</b> · EKF, map matching</summary>
 <br>
 
-GPS-denied drone navigation over simulated Martian terrain.
-
-- Feature pipelines using **ORB, BRIEF, AKAZE and FAST**
-- **VIO** tuned for stable flight and position estimation in **ROS + Gazebo**
+Sensor fusion on smartphone IMU data, holding drift under 10% on the IO-VNBD dataset.
 </details>
 
-## 🧰 `cat stack.yml`
+## ⚙️ Toolkit
 
-```yaml
-languages:  [C, "C#", Python, Java, R, Kotlin, JavaScript, SQL]
-web:        [.NET, React, Node.js, Express.js, Tailwind CSS, HTML, CSS]
-ai_vision:  [YOLOv8, OpenCV, TensorFlow, Scikit-Learn, VIO, n8n, Agentic Systems]
-data:       [Pandas, Matplotlib, Data Cleaning, Model Evaluation]
-devops:     [AWS, Git, GitHub Actions, Docker, MySQL, MongoDB]
-```
+**Vision & DL:** `YOLOv8` `OpenCV` `TensorFlow`
 
-## 🕓 `git log --career`
+**ML & data:** `Scikit-Learn` `Pandas` `Matplotlib` `Python` `R`
 
-```diff
-+ 2026 Sep-Oct  SDE Intern @ SmartLogics   ERP modules in C# / .NET, legacy refactoring
-+ 2023 Jun-Sep  AI Intern @ IBM SkillsBuild   rule-based and ML chatbots
-```
+**AI systems:** `Agentic Systems` `n8n`
 
-<details>
-<summary><b>🏆 <code>sudo cat achievements.log</code></b></summary>
-<br>
+**Ship it:** `Docker` `AWS` `GitHub Actions` `MySQL` `MongoDB`
 
-- ⚓ SSB recommended for Indian Naval Academy (Navy Tech Entry), **AIR 15**
-- 🛸 Session Lead, drone tech and computer vision, AeroClub KIET
-- 🧑‍🏫 Mentored two Class 11 students to a Top 100 rank in a CBSE AI hackathon
-- 🎤 50+ MUNs; Best Parliamentarian (’24) and Best Delegate (’26)
-- 🎙️ Host of SPIC MACAY ’26, Epoque ’26 and more
-</details>
+## 📍 Experience
 
-<div align="center">
+- **SDE Intern, SmartLogics** (Sep–Oct 2026): ERP software in C# and .NET
+- **AI Intern, IBM SkillsBuild** (Jun–Sep 2023): rule-based and learning-based chatbots
 
-`while (true) { build(); break_(); debug(); }`
-
-</div>
+🏆 SSB recommended for Indian Naval Academy (AIR 15) · AeroClub session lead · 50+ MUNs
