@@ -1,48 +1,56 @@
-<img src="./hero.svg" width="100%" alt="Saar Malhotra: image processing, deep learning, machine learning" />
+<img src="./hero.svg" width="100%" alt="The name Saar Malhotra emerging from noise" />
 
 <div align="center">
 
-[`LinkedIn`](https://linkedin.com/in/YOUR_LINKEDIN) · [`LeetCode`](https://leetcode.com/u/YOUR_LEETCODE) · [`Email`](mailto:saarmalhotra@gmail.com)
+# 🤖 Model card: `saar-malhotra`
 
-B.Tech CSE at KIET · AI, ML, DL and image processing
+`task: computer-vision` `base: B.Tech-CSE @ KIET` `status: still training`
+
+[`LinkedIn`](https://linkedin.com/in/YOUR_LINKEDIN) · [`LeetCode`](https://leetcode.com/u/YOUR_LEETCODE) · [`Email`](mailto:saarmalhotra@gmail.com)
 
 </div>
 
+## Model description
+A human model fine-tuned to make machines see. Specialises in **AI, deep learning and image processing**.
+
+## ▶ Run inference
+<sub>Click a prompt.</sub>
+
+<details><summary><code>>>> Can you find a crack in a dam?</code></summary>
 <br>
 
-## Run a filter on my initials
-
-<details open>
-<summary><b>▶ Original</b></summary>
-<br>
-<img src="./raw.svg" width="360" alt="Original" />
+Yes. **YOLOv8 segmentation** running in real time on a Raspberry Pi 5. Took it to the SIH ’26 national rounds.
 </details>
 
-<details>
-<summary><b>▶ Box blur 3×3</b></summary>
+<details><summary><code>>>> Can you navigate on Mars?</code></summary>
 <br>
-<img src="./blur.svg" width="360" alt="Box blur 3×3" />
+
+In simulation: feature matching (ORB, AKAZE, FAST) and **Visual Inertial Odometry** in Gazebo, for the ISRO Robotics Challenge ’26.
 </details>
 
-<details>
-<summary><b>▶ Sobel edge detection</b></summary>
+<details><summary><code>>>> What if GPS dies?</code></summary>
 <br>
-<img src="./edges.svg" width="360" alt="Sobel edge detection" />
+
+An **Extended Kalman Filter** with map matching kept drift under 10% on the IO-VNBD dataset.
 </details>
 
-## Selected work
+## Training history
+```text
+2023  IBM SkillsBuild   ██░░░░  AI Intern, chatbots
+2025  KIET              ████░░  B.Tech begins, CGPA 8.4
+2026  SmartLogics       █████░  SDE Intern, C# / .NET
+next  ??????????        ██████  your team?
+```
 
-| | Project | Built with |
-|:-:|---|---|
-| 01 | **Crack segmentation**<br>Real-time surface inspection on Raspberry Pi 5 | YOLOv8 |
-| 02 | **Martian visual navigation**<br>Feature matching and odometry without GPS | OpenCV · VIO · ROS |
-| 03 | **GNSS blackout tracking**<br>Under 10% drift on IO-VNBD | EKF · Flutter |
-
-## Toolkit
-
+## Dependencies
 <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv,sklearn,docker,aws,git,mongodb" alt="Python, TensorFlow, OpenCV, Scikit-Learn, Docker, AWS, Git, MongoDB" />
 
-## Experience
+## Evaluation
+| Benchmark | Result |
+|---|---|
+| SSB, Indian Naval Academy entry | All India Rank 15 |
+| National Youth Parliament ’24 | Best Parliamentarian |
+| Model United Nations | 50+ conferences |
 
-**SmartLogics** · SDE Intern · 2026<br>
-**IBM SkillsBuild** · AI Intern · 2023
+## Known limitations
+> May turn any discussion into a debate.
