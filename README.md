@@ -4,7 +4,7 @@
 
 [`LinkedIn`](https://linkedin.com/in/YOUR_LINKEDIN) · [`LeetCode`](https://leetcode.com/u/YOUR_LEETCODE) · [`Email`](mailto:saarmalhotra@gmail.com)
 
-B.Tech CSE at KIET · AI, deep learning and image processing
+B.Tech CSE at KIET · AI, ML, DL and image processing
 
 </div>
 
