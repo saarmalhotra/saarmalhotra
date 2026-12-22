@@ -4,9 +4,9 @@
 
 # 🤖 Model card: `saar-malhotra`
 
-`task: computer-vision` `base: B.Tech-CSE @ KIET` `status: still training`
+`task: computer-vision` `base: B.Tech-CS @ KIET` `status: still training`
 
-[`LinkedIn`](https://linkedin.com/in/YOUR_LINKEDIN) · [`LeetCode`](https://leetcode.com/u/YOUR_LEETCODE) · [`Email`](mailto:saarmalhotra@gmail.com)
+[`LinkedIn`](https://www.linkedin.com/in/saar-malhotra-94779b343/) · [`LeetCode`](https://leetcode.com/u/saarmalhotra) · [`Email`](mailto:saarmalhotra@gmail.com)
 
 </div>
 
