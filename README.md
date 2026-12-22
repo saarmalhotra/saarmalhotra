@@ -4,7 +4,7 @@
 
 [`LinkedIn`](https://linkedin.com/in/YOUR_LINKEDIN) · [`LeetCode`](https://leetcode.com/u/YOUR_LEETCODE) · [`Email`](mailto:saarmalhotra@gmail.com)
 
-**B.Tech CSE @ KIET (2025 – present) · CGPA 8.4**
+**B.Tech CSE @ KIET (2025 – present)**
 
 </div>
 
