@@ -49,7 +49,7 @@ next  ??????????        ██████  your team?
 | Benchmark | Result |
 |---|---|
 | SSB, Indian Naval Academy entry | All India Rank 15 |
-| National Youth Parliament ’24 | Best Parliamentarian |
+| AeroClub KIET | Computer Vision Lead |
 | Model United Nations | 50+ conferences |
 
 ## Known limitations
